@@ -6,6 +6,8 @@ Public-domain books and documents for [Document Fighter](https://document-fighte
 
 Catalog: [`english/catalog.json`](english/catalog.json)
 
+Source index: [`SOURCES.md`](SOURCES.md) lists every id, what kind of text it is, and the page it was taken from.
+
 Raw URL the game uses:
 
 ```

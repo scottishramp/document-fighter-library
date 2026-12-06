@@ -58,7 +58,64 @@ WORKS = [
     {"id": "en/peter-pan", "pg": 16, "title": "Peter Pan", "shortTitle": "Peter Pan", "author": "J. M. Barrie", "year": 1911, "rightsExtra": "Public domain in the United States. This text matches the 1911 book. The United Kingdom grants Great Ormond Street Hospital a special royalty right in Peter Pan."},
     {"id": "en/grimms-fairy-tales", "pg": 2591, "title": "Grimms' Fairy Tales", "shortTitle": "Grimms' Fairy Tales", "author": "Jacob Grimm and Wilhelm Grimm", "year": 1812},
     {"id": "en/the-prince", "pg": 1232, "title": "The Prince", "shortTitle": "The Prince", "author": "Niccolò Machiavelli, translated by W. K. Marriott", "year": 1532},
+    {"id": "en/common-sense", "pg": 147, "form": "essay", "title": "Common Sense", "shortTitle": "Common Sense", "author": "Thomas Paine", "year": 1776},
+    {"id": "en/the-federalist-papers", "pg": 1404, "form": "essay", "title": "The Federalist Papers", "shortTitle": "Federalist Papers", "author": "Alexander Hamilton, James Madison, and John Jay", "year": 1788},
+    {"id": "en/a-modest-proposal", "pg": 1080, "form": "essay", "title": "A Modest Proposal", "shortTitle": "A Modest Proposal", "author": "Jonathan Swift", "year": 1729},
+    {"id": "en/walden", "pg": 205, "form": "essay", "title": "Walden, and On the Duty of Civil Disobedience", "shortTitle": "Walden", "author": "Henry David Thoreau", "year": 1854},
+    {"id": "en/essays-first-series", "pg": 2944, "form": "essay", "title": "Essays, First Series", "shortTitle": "Emerson Essays", "author": "Ralph Waldo Emerson", "year": 1841},
+    {"id": "en/the-souls-of-black-folk", "pg": 408, "form": "essay", "title": "The Souls of Black Folk", "shortTitle": "Souls of Black Folk", "author": "W. E. B. Du Bois", "year": 1903},
+    {"id": "en/the-communist-manifesto", "pg": 61, "form": "essay", "title": "The Communist Manifesto", "shortTitle": "Communist Manifesto", "author": "Karl Marx and Friedrich Engels", "year": 1848},
+    {"id": "en/the-art-of-war", "pg": 132, "form": "essay", "title": "The Art of War", "shortTitle": "The Art of War", "author": "Sun Tzu, translated by Lionel Giles", "year": 1910, "startAt": "Preface by Lionel Giles"},
+    {"id": "en/orthodoxy", "pg": 130, "form": "essay", "title": "Orthodoxy", "shortTitle": "Orthodoxy", "author": "G. K. Chesterton", "year": 1908},
+    {"id": "en/the-republic", "pg": 150, "form": "book", "title": "The Republic", "shortTitle": "The Republic", "author": "Plato, translated by Benjamin Jowett", "year": 1888},
+    {"id": "en/meditations", "pg": 2680, "form": "essay", "title": "Meditations", "shortTitle": "Meditations", "author": "Marcus Aurelius, translated by Meric Casaubon", "year": 1634},
+    {"id": "en/on-the-origin-of-species", "pg": 1228, "form": "book", "title": "On the Origin of Species", "shortTitle": "Origin of Species", "author": "Charles Darwin", "year": 1859, "startAt": "BY MEANS OF NATURAL SELECTION"},
+    {"id": "en/lincoln-papers", "pg": 3253, "form": "letters", "title": "The Papers and Writings of Abraham Lincoln", "shortTitle": "Lincoln Papers", "author": "Abraham Lincoln", "year": 1865},
+    {"id": "en/letters-from-a-hilltop", "pg": 11011, "form": "letters", "title": "A Hilltop on the Marne", "shortTitle": "Hilltop on the Marne", "author": "Mildred Aldrich", "year": 1915, "startAt": "A HILLTOP ON THE MARNE"},
+    {"id": "en/washington-papers", "pg": 11314, "form": "document", "title": "Messages and Papers of George Washington", "shortTitle": "Washington Papers", "author": "George Washington", "year": 1796},
+    {"id": "en/autobiography-of-benjamin-franklin", "pg": 20203, "form": "document", "title": "Autobiography of Benjamin Franklin", "shortTitle": "Franklin Autobiography", "author": "Benjamin Franklin", "year": 1791, "startAt": "AUTOBIOGRAPHY"},
+    {"id": "en/narrative-of-frederick-douglass", "pg": 23, "form": "document", "title": "Narrative of the Life of Frederick Douglass, an American Slave", "shortTitle": "Frederick Douglass", "author": "Frederick Douglass", "year": 1845},
+    {"id": "en/the-scarlet-letter", "pg": 33, "title": "The Scarlet Letter", "shortTitle": "The Scarlet Letter", "author": "Nathaniel Hawthorne", "year": 1850},
+    {"id": "en/anne-of-green-gables", "pg": 45, "title": "Anne of Green Gables", "shortTitle": "Anne of Green Gables", "author": "L. M. Montgomery", "year": 1908},
+    {"id": "en/the-awakening", "pg": 160, "title": "The Awakening, and Selected Short Stories", "shortTitle": "The Awakening", "author": "Kate Chopin", "year": 1899},
+    {"id": "en/the-picture-of-dorian-gray", "pg": 174, "title": "The Picture of Dorian Gray", "shortTitle": "Dorian Gray", "author": "Oscar Wilde", "year": 1890},
+    {"id": "en/the-turn-of-the-screw", "pg": 209, "form": "story", "title": "The Turn of the Screw", "shortTitle": "Turn of the Screw", "author": "Henry James", "year": 1898},
+    {"id": "en/the-legend-of-sleepy-hollow", "pg": 41, "form": "story", "title": "The Legend of Sleepy Hollow", "shortTitle": "Sleepy Hollow", "author": "Washington Irving", "year": 1820},
+    {"id": "en/a-study-in-scarlet", "pg": 244, "title": "A Study in Scarlet", "shortTitle": "A Study in Scarlet", "author": "Arthur Conan Doyle", "year": 1887},
+    {"id": "en/the-sign-of-the-four", "pg": 2097, "title": "The Sign of the Four", "shortTitle": "Sign of the Four", "author": "Arthur Conan Doyle", "year": 1890},
+    {"id": "en/the-hound-of-the-baskervilles", "pg": 2852, "title": "The Hound of the Baskervilles", "shortTitle": "Hound of the Baskervilles", "author": "Arthur Conan Doyle", "year": 1902},
+    {"id": "en/little-women", "pg": 514, "title": "Little Women", "shortTitle": "Little Women", "author": "Louisa May Alcott", "year": 1868},
+    {"id": "en/wuthering-heights", "pg": 768, "title": "Wuthering Heights", "shortTitle": "Wuthering Heights", "author": "Emily Brontë", "year": 1847},
+    {"id": "en/gullivers-travels", "pg": 829, "title": "Gulliver's Travels", "shortTitle": "Gulliver's Travels", "author": "Jonathan Swift", "year": 1726},
+    {"id": "en/jane-eyre", "pg": 1260, "title": "Jane Eyre", "shortTitle": "Jane Eyre", "author": "Charlotte Brontë", "year": 1847},
+    {"id": "en/leaves-of-grass", "pg": 1322, "form": "poem", "title": "Leaves of Grass", "shortTitle": "Leaves of Grass", "author": "Walt Whitman", "year": 1855},
+    {"id": "en/great-expectations", "pg": 1400, "title": "Great Expectations", "shortTitle": "Great Expectations", "author": "Charles Dickens", "year": 1861},
+    {"id": "en/hamlet", "pg": 1524, "form": "play", "title": "Hamlet", "shortTitle": "Hamlet", "author": "William Shakespeare", "year": 1603},
+    {"id": "en/the-odyssey", "pg": 1727, "title": "The Odyssey", "shortTitle": "The Odyssey", "author": "Homer, translated by Samuel Butler", "year": 1900},
+    {"id": "en/the-iliad", "pg": 2199, "title": "The Iliad", "shortTitle": "The Iliad", "author": "Homer, translated by Samuel Butler", "year": 1898},
+    {"id": "en/moby-dick", "pg": 2701, "title": "Moby-Dick", "shortTitle": "Moby-Dick", "author": "Herman Melville", "year": 1851},
+    {"id": "en/emma", "pg": 158, "title": "Emma", "shortTitle": "Emma", "author": "Jane Austen", "year": 1815},
+    {"id": "en/persuasion", "pg": 105, "title": "Persuasion", "shortTitle": "Persuasion", "author": "Jane Austen", "year": 1817},
+    {"id": "en/sense-and-sensibility", "pg": 161, "title": "Sense and Sensibility", "shortTitle": "Sense and Sensibility", "author": "Jane Austen", "year": 1811},
+    {"id": "en/oliver-twist", "pg": 730, "title": "Oliver Twist", "shortTitle": "Oliver Twist", "author": "Charles Dickens", "year": 1838},
+    {"id": "en/david-copperfield", "pg": 766, "title": "David Copperfield", "shortTitle": "David Copperfield", "author": "Charles Dickens", "year": 1850},
+    {"id": "en/the-story-of-doctor-dolittle", "pg": 501, "title": "The Story of Doctor Dolittle", "shortTitle": "Doctor Dolittle", "author": "Hugh Lofting", "year": 1920},
+    {"id": "en/poe-works-volume-1", "pg": 2147, "title": "The Works of Edgar Allan Poe, Volume 1", "shortTitle": "Poe, Volume 1", "author": "Edgar Allan Poe", "year": 1845},
+    {"id": "en/crime-and-punishment", "pg": 2554, "title": "Crime and Punishment", "shortTitle": "Crime and Punishment", "author": "Fyodor Dostoevsky, translated by Constance Garnett", "year": 1914},
+    {"id": "en/anna-karenina", "pg": 1399, "title": "Anna Karenina", "shortTitle": "Anna Karenina", "author": "Leo Tolstoy, translated by Constance Garnett", "year": 1901},
+    {"id": "en/war-and-peace", "pg": 2600, "title": "War and Peace", "shortTitle": "War and Peace", "author": "Leo Tolstoy, translated by Aylmer Maude and Louise Maude", "year": 1923},
+    {"id": "en/ulysses", "pg": 4300, "title": "Ulysses", "shortTitle": "Ulysses", "author": "James Joyce", "year": 1922, "rightsExtra": "Public domain in the United States. First published in 1922."},
+    {"id": "en/the-great-gatsby", "pg": 64317, "title": "The Great Gatsby", "shortTitle": "The Great Gatsby", "author": "F. Scott Fitzgerald", "year": 1925, "rightsExtra": "Public domain in the United States since 2021. First published in 1925."},
 ]
+
+FORMS = {
+    "en/us-constitution-preamble": "document",
+    "en/declaration-of-independence": "document",
+    "en/gettysburg-address": "speech",
+    "en/us-constitution": "document",
+    "en/the-raven": "poem",
+    "en/the-yellow-wallpaper": "story",
+}
 
 
 def strip_gutenberg(text: str) -> str:
@@ -126,6 +183,7 @@ def main() -> None:
             "author": spec["author"],
             "year": spec["year"],
             "rights": rights,
+            "form": spec.get("form") or FORMS.get(spec["id"], "book"),
             "source": spec.get("source") or f"Project Gutenberg ebook {spec.get('pg')}",
             "sourceUrl": spec.get("sourceUrl") or f"https://www.gutenberg.org/ebooks/{spec.get('pg')}",
             "path": path,
@@ -147,7 +205,28 @@ def main() -> None:
         json.dumps(catalog, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
+    write_source_index(works)
     print(f"catalog works: {len(works)}")
+
+
+def write_source_index(works: list) -> None:
+    ordered = sorted(works, key=lambda item: (item["form"], item["title"].lower()))
+    lines = [
+        "# Source index",
+        "",
+        "Where each English text was found. Retrieved 2026-12-05.",
+        "Project Gutenberg files had the Gutenberg header and footer removed before they were saved here.",
+        "The works are public domain in the United States. Ids are permanent.",
+        "",
+        "| Id | Form | Title | Author | Year | Found at |",
+        "| --- | --- | --- | --- | --- | --- |",
+    ]
+    for work in ordered:
+        lines.append(
+            "| `{id}` | {form} | {title} | {author} | {year} | {sourceUrl} |".format(**work)
+        )
+    lines.append("")
+    (ROOT / "SOURCES.md").write_text("\n".join(lines), encoding="utf-8")
 
 
 if __name__ == "__main__":
