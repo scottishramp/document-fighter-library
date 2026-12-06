@@ -197,6 +197,7 @@ def main() -> None:
         "version": 1,
         "language": "en",
         "folder": "english",
+        "libraryIndex": "index.json",
         "updated": "2026-12-05",
         "idRule": "Ids are permanent. Do not rename or reuse an id. New works get a new id.",
         "works": works,
@@ -206,7 +207,60 @@ def main() -> None:
         encoding="utf-8",
     )
     write_source_index(works)
+    write_library_index(works)
     print(f"catalog works: {len(works)}")
+
+
+def fnv1a32(text: str) -> int:
+    digest = 2166136261
+    for byte in text.encode("utf-8"):
+        digest ^= byte
+        digest = (digest * 16777619) & 0xFFFFFFFF
+    return digest
+
+
+def work_of_the_day(works: list, day: str, language: str, rule: dict) -> dict:
+    forms = set(rule["eligible"]["forms"])
+    minimum = int(rule["eligible"]["minWords"])
+    eligible = [work for work in works if work.get("form") in forms and int(work.get("wordCount") or 0) >= minimum]
+    eligible.sort(key=lambda work: work["id"])
+    if not eligible:
+        raise SystemExit(f"No work of the day for {language} on {day}")
+    key = rule["key"].replace("{YYYY-MM-DD}", day).replace("{language}", language)
+    return eligible[fnv1a32(key) % len(eligible)]
+
+
+def write_library_index(works: list) -> None:
+    rule = {
+        "id": "fnv1a32-mod-utc-date",
+        "timezone": "UTC",
+        "eligible": {"forms": ["book"], "minWords": 5000},
+        "key": "{YYYY-MM-DD}|{language}",
+        "hash": "FNV-1a 32-bit of the UTF-8 key. Offset basis 2166136261. Prime 16777619.",
+        "pick": "Sort eligible ids ascending. The work is eligible[hash modulo count]. The same UTC date selects the same work for every reader.",
+    }
+    example_day = "2026-12-05"
+    chosen = work_of_the_day(works, example_day, "en", rule)
+    index = {
+        "name": "Public Domain Shelf",
+        "version": 1,
+        "updated": "2026-12-05",
+        "description": "Public-domain texts with stable ids. Start here. The shelf is not tied to one application.",
+        "idRule": "Ids are permanent. An id is the language code, a slash, and a slug: en/pride-and-prejudice. Do not rename or reuse an id.",
+        "rawBase": "https://raw.githubusercontent.com/scottishramp/document-fighter-library/main/",
+        "languages": [
+            {
+                "code": "en",
+                "name": "English",
+                "catalog": "english/catalog.json",
+                "textFolder": "english",
+                "sources": "SOURCES.md",
+            }
+        ],
+        "workOfTheDay": {**rule, "example": {"date": example_day, "language": "en", "id": chosen["id"], "title": chosen["title"]}},
+    }
+    (ROOT / "index.json").write_text(json.dumps(index, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"work of the day {example_day}: {chosen['id']}")
 
 
 def write_source_index(works: list) -> None:
